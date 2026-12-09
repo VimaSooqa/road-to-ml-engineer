@@ -1,0 +1,38 @@
+# Python bytecode, environments, builds, and tool caches
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+build/
+dist/
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Jupyter autosaves
+.ipynb_checkpoints/
+
+# LaTeX intermediate files (finished PDFs are tracked)
+*.aux
+*.bbl
+*.bcf
+*.blg
+*.fdb_latexmk
+*.fls
+*.lof
+*.log
+*.lot
+*.out
+*.run.xml
+*.synctex.gz
+*.toc
+*.idx
+*.ilg
+*.ind
+*.xdv
+
+# Local Codex instructions
+/AGENTS.md
