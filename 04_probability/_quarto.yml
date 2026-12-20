@@ -1,0 +1,25 @@
+project:
+  type: book
+  output-dir: _book
+book:
+  title: "Теория вероятностей"
+  chapters:
+    - index.qmd
+    - chapters/01_foundations.qmd
+lang: ru
+format:
+  html:
+    theme: cosmo
+    toc: true
+    html-math-method: mathjax
+  pdf:
+    documentclass: scrbook
+    pdf-engine: xelatex
+    papersize: a4
+    mainfont: "CMU Serif"
+    geometry:
+      - inner=30mm
+      - outer=20mm
+      - top=25mm
+      - bottom=25mm
+    classoption: [twoside]
