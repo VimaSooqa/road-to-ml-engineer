@@ -1,0 +1,7 @@
+# Основы теории вероятностей
+
+<!-- Draft placeholder: transfer the approved full text of sections 1 and 2 before publication. -->
+
+## Элементарные исходы и события
+
+## Алгебры и сигма-алгебры множеств
