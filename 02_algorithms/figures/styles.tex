@@ -1,0 +1,15 @@
+% Shared visual conventions for the diagrams in volume II.
+\definecolor{BookInk}{HTML}{213A51}
+\definecolor{BookBlue}{HTML}{2869A5}
+\definecolor{BookTeal}{HTML}{087F78}
+\definecolor{BookAmber}{HTML}{CE791F}
+\definecolor{BookPlum}{HTML}{834675}
+\tikzset{
+  array diagram/.style={x=8mm,y=8mm,font=\small,text=BookInk},
+  cell/.style={minimum width=8mm,minimum height=5.8mm,inner sep=0pt,
+    draw=BookInk!65,fill=BookBlue!6},
+  selected/.style={cell,draw=BookTeal,fill=BookTeal!30},
+  boundary/.style={cell,draw=BookAmber!80!black,fill=BookAmber!44},
+  result/.style={cell,draw=BookTeal!70!black,fill=BookTeal!76!black,text=white},
+  motion/.style={->,semithick,draw=BookAmber!80!black},
+}

@@ -2,15 +2,15 @@
 \centering
 \begin{tikzpicture}[level distance=9mm,
  level 1/.style={sibling distance=49mm},level 2/.style={sibling distance=24.5mm},
- level 3/.style={sibling distance=12.25mm},every node/.style={circle,draw,inner sep=1.5pt,minimum size=5mm,font=\small}]
-\node (root) {8}
- child {node (a) {4}
-   child {node (b) {2} child {node (c) {1}} child {node {1}}}
+ level 3/.style={sibling distance=12.25mm},edge from parent/.append style={draw=BookBlue!60},every node/.style={circle,draw=BookBlue,fill=BookBlue!13,text=BookInk,inner sep=1.5pt,minimum size=5mm,font=\small}]
+\node[draw=BookTeal,fill=BookTeal!30] (root) {8}
+ child {node[draw=BookTeal,fill=BookTeal!30] (a) {4}
+   child {node[draw=BookTeal,fill=BookTeal!30] (b) {2} child {node[draw=BookTeal,fill=BookTeal!30] (c) {1}} child {node {1}}}
    child {node {2} child {node {1}} child {node {1}}}}
  child {node {4}
    child {node {2} child {node {1}} child {node {1}}}
    child {node {2} child {node {1}} child {node {1}}}};
-\draw[very thick] (root)--(a) (a)--(b) (b)--(c);
+\draw[BookTeal!80!black,very thick] (root)--(a) (a)--(b) (b)--(c);
 \end{tikzpicture}
 \caption{Дерево вызовов для аргумента 8. Жирной линией отмечена ветвь из четырёх одновременно активных вызовов.}\label{fig:recursion}
 \end{figure}

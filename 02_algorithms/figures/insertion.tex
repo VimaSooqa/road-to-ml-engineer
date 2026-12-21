@@ -1,29 +1,29 @@
 \begin{figure}[htbp]
 \centering
-\begin{tikzpicture}[x=8mm,y=8mm,cell/.style={minimum width=8mm,minimum height=5.8mm,inner sep=0pt,font=\small},font=\small]
+\begin{tikzpicture}[array diagram]
 \node[anchor=east] at (-.6,1.9) {До вставки};
-\node[cell,draw] at (0,1.9) {3};
-\node[cell,draw] at (1,1.9) {7};
-\node[cell,draw] at (2,1.9) {9};
-\node[cell,draw] at (3,1.9) {2};
-\node[cell,draw] at (4,1.9) {5};
-\node[cell,draw] at (5,1.9) {};
+\node[cell] at (0,1.9) {3};
+\node[cell] at (1,1.9) {7};
+\node[cell] at (2,1.9) {9};
+\node[cell] at (3,1.9) {2};
+\node[cell] at (4,1.9) {5};
+\node[cell] at (5,1.9) {};
 \node[anchor=east] at (-.6,0) {После вставки};
-\node[cell,draw] at (0,0) {3};
-\node[cell,draw] at (1,0) {7};
-\node[cell,draw,fill=black!13] at (2,0) {8};
-\node[cell,draw] at (3,0) {9};
-\node[cell,draw] at (4,0) {2};
-\node[cell,draw] at (5,0) {5};
+\node[cell] at (0,0) {3};
+\node[cell] at (1,0) {7};
+\node[boundary] at (2,0) {8};
+\node[cell] at (3,0) {9};
+\node[cell] at (4,0) {2};
+\node[cell] at (5,0) {5};
 \node[above] at (0,2.3) {\scriptsize $p$};
 \node[above] at (1,2.3) {\scriptsize $p+s$};
 \node[above] at (2,2.3) {\scriptsize $p+2s$};
 \node[above] at (3,2.3) {\scriptsize $p+3s$};
 \node[above] at (4,2.3) {\scriptsize $p+4s$};
 \node[above] at (5,2.3) {\scriptsize $p+5s$};
-\draw[->] (2,1.51)--(3,.39);
-\draw[->] (3,1.51)--(4,.39);
-\draw[->] (4,1.51)--(5,.39);
+\draw[motion] (2,1.51)--(3,.39);
+\draw[motion] (3,1.51)--(4,.39);
+\draw[motion] (4,1.51)--(5,.39);
 \end{tikzpicture}
 \caption{Вставка значения 8 на позицию 2. Освобождая ячейку, элементы сдвигают начиная с правого конца.}\label{fig:insertion}
 \end{figure}

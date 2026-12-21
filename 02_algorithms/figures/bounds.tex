@@ -4,11 +4,11 @@
 \begin{axis}[width=10.4cm,height=4.8cm,xmin=0,xmax=7.8,ymin=0,ymax=17,
  axis lines=left,xlabel={$n$},ylabel={стоимость},ylabel style={font=\small},
  xtick={2},xticklabels={$n_0$},ytick=\empty,clip=false]
- \addplot[black,domain=0:7,samples=2] {2*x+2} node[right] {$Cg(n)$};
- \addplot[black,thick,domain=0:7,samples=60] {x+3} node[right] {$f(n)$};
- \addplot[black,dashed,domain=0:7,samples=2] {.5*x+.5} node[right] {$cg(n)$};
- \draw[densely dotted] (axis cs:2,0)--(axis cs:2,6);
+ \addplot[BookBlue,semithick,domain=0:7,samples=2] {2*x+2} node[right] {$Cg(n)$};
+ \addplot[BookTeal,very thick,domain=0:7,samples=60] {x+3} node[right] {$f(n)$};
+ \addplot[BookPlum,dashed,semithick,domain=0:7,samples=2] {.5*x+.5} node[right] {$cg(n)$};
+ \draw[BookAmber!80!black,densely dotted,thick] (axis cs:2,0)--(axis cs:2,6);
 \end{axis}
 \end{tikzpicture}
-\caption{Двусторонняя оценка при $n\ge n_0$. Здесь $g(n)=n+1$, $f(n)=n+3$, $c=1/2$, $C=2$; допустим порог $n_0=2$.}\label{fig:bounds}
+\caption{Двусторонняя оценка при $n\ge n_0$. Здесь $g(n)=n+1$, $f(n)=n+3$, $c=\frac{1}{2}$, $C=2$; допустим порог $n_0=2$.}\label{fig:bounds}
 \end{figure}

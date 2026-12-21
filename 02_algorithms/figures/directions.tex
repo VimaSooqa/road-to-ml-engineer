@@ -1,23 +1,23 @@
 \begin{figure}[htbp]
 \centering
-\begin{tikzpicture}[x=8mm,y=8mm,cell/.style={minimum width=8mm,minimum height=5.8mm,inner sep=0pt,font=\small},font=\small]
+\begin{tikzpicture}[array diagram]
 \node[anchor=east] at (-.6,1.8) {Встречное};
-\node[cell,draw,fill=black!13] at (0,1.8) {0};
-\node[cell,draw] at (1,1.8) {1};
-\node[cell,draw] at (2,1.8) {2};
-\node[cell,draw] at (3,1.8) {3};
-\node[cell,draw] at (4,1.8) {4};
-\node[cell,draw] at (5,1.8) {5};
-\node[cell,draw,fill=black!13] at (6,1.8) {6};
+\node[selected] at (0,1.8) {0};
+\node[cell] at (1,1.8) {1};
+\node[cell] at (2,1.8) {2};
+\node[cell] at (3,1.8) {3};
+\node[cell] at (4,1.8) {4};
+\node[cell] at (5,1.8) {5};
+\node[boundary] at (6,1.8) {6};
 \node[anchor=east] at (-.6,0) {Однонаправленное};
-\node[cell,draw] at (0,0) {0};
-\node[cell,draw,fill=black!13] at (1,0) {1};
-\node[cell,draw] at (2,0) {2};
-\node[cell,draw,fill=black!13] at (3,0) {3};
-\node[cell,draw] at (4,0) {4};
-\node[cell,draw] at (5,0) {5};
-\node[cell,draw] at (6,0) {6};
-\draw[->] (0,1.25)--(1.3,1.25); \draw[->] (6,1.25)--(4.7,1.25); \draw[->] (1,-.55)--(2.3,-.55); \draw[->] (3,-.55)--(4.3,-.55);
+\node[cell] at (0,0) {0};
+\node[selected] at (1,0) {1};
+\node[cell] at (2,0) {2};
+\node[boundary] at (3,0) {3};
+\node[cell] at (4,0) {4};
+\node[cell] at (5,0) {5};
+\node[cell] at (6,0) {6};
+\draw[->,semithick,BookTeal] (0,1.25)--(1.3,1.25); \draw[motion] (6,1.25)--(4.7,1.25); \draw[->,semithick,BookTeal] (1,-.55)--(2.3,-.55); \draw[motion] (3,-.55)--(4.3,-.55);
 \end{tikzpicture}
 \caption{Направления движения указателей. В ячейках указаны индексы.}\label{fig:directions}
 \end{figure}
