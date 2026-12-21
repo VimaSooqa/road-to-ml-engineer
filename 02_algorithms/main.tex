@@ -1,0 +1,27 @@
+% Compile twice with XeLaTeX from 02_algorithms:
+% xelatex -jobname=algorithms main.tex
+\makeatletter
+\def\input@path{{../common/}}
+\makeatother
+\documentclass{textbook}
+\renewcommand{\seriesvolume}{Алгоритмы и структуры данных}
+\hypersetup{pdftitle={Алгоритмы и структуры данных. Том II},
+  pdfsubject={Математические и инженерные основы машинного обучения}}
+\begin{document}
+\frontmatter
+\begin{titlepage}
+\centering
+\vspace*{17mm}
+{\Large Математические и инженерные основы\\[2pt]машинного обучения\par}
+\vspace{31mm}
+{\large Том II\par}
+\vspace{7mm}
+{\fontsize{31}{35}\selectfont\bfseries Алгоритмы\\и структуры данных\par}
+\vfill
+{\large Первая редакция\par}
+\vspace*{14mm}
+\end{titlepage}
+{\small\tableofcontents}
+\mainmatter
+\input{chapters/chapter_01}
+\end{document}

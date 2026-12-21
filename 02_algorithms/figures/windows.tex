@@ -1,0 +1,43 @@
+\begin{figure}[htbp]
+\centering
+\begin{tikzpicture}[x=8mm,y=8mm,cell/.style={minimum width=8mm,minimum height=5.8mm,inner sep=0pt,font=\small},font=\small]
+\node[anchor=east] at (-.6,4) {$[0,2]$};
+\node[cell,draw,fill=black!13] at (0,4) {1};
+\node[cell,draw,fill=black!13] at (1,4) {2};
+\node[cell,draw,fill=black!13] at (2,4) {3};
+\node[cell,draw] at (3,4) {4};
+\node[cell,draw] at (4,4) {5};
+\node[anchor=east] at (-.6,3) {$[1,3]$};
+\node[cell,draw] at (0,3) {1};
+\node[cell,draw,fill=black!13] at (1,3) {2};
+\node[cell,draw,fill=black!13] at (2,3) {3};
+\node[cell,draw,fill=black!13] at (3,3) {4};
+\node[cell,draw] at (4,3) {5};
+\node[anchor=east] at (-.6,2) {$[2,4]$};
+\node[cell,draw] at (0,2) {1};
+\node[cell,draw] at (1,2) {2};
+\node[cell,draw,fill=black!13] at (2,2) {3};
+\node[cell,draw,fill=black!13] at (3,2) {4};
+\node[cell,draw,fill=black!13] at (4,2) {5};
+\node[anchor=east] at (-.6,0.65) {$[1,2]$};
+\node[cell,draw] at (0,0.65) {1};
+\node[cell,draw,fill=black!13] at (1,0.65) {2};
+\node[cell,draw,fill=black!13] at (2,0.65) {3};
+\node[cell,draw] at (3,0.65) {4};
+\node[cell,draw] at (4,0.65) {5};
+\node[anchor=east] at (-.6,-0.35) {$[1,3]$};
+\node[cell,draw] at (0,-0.35) {1};
+\node[cell,draw,fill=black!13] at (1,-0.35) {2};
+\node[cell,draw,fill=black!13] at (2,-0.35) {3};
+\node[cell,draw,fill=black!13] at (3,-0.35) {4};
+\node[cell,draw] at (4,-0.35) {5};
+\node[anchor=east] at (-.6,-1.35) {$[2,3]$};
+\node[cell,draw] at (0,-1.35) {1};
+\node[cell,draw] at (1,-1.35) {2};
+\node[cell,draw,fill=black!13] at (2,-1.35) {3};
+\node[cell,draw,fill=black!13] at (3,-1.35) {4};
+\node[cell,draw] at (4,-1.35) {5};
+
+\end{tikzpicture}
+\caption{Вверху — три положения окна длины 3. Внизу — расширение и последующее сужение окна переменной длины.}\label{fig:windows}
+\end{figure}
